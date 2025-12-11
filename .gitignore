@@ -1,0 +1,15 @@
+# Compiled object files
+*.o
+
+# Compiled executable
+a.out
+*.exe
+*.out
+
+# Build directories
+build/
+bin/
+dist/
+
+# Debug files
+*.dSYM/
